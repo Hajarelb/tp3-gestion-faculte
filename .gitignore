@@ -1,0 +1,28 @@
+# --- Cles RSA : NE JAMAIS PUBLIER (la cle privee permet de forger des jetons ADMIN) ---
+*.pem
+**/certs/*.pem
+**/keys/
+
+# --- Maven / Java ---
+target/
+*.class
+*.log
+.mvn/wrapper/maven-wrapper.jar
+
+# --- IDE ---
+.idea/
+*.iml
+.vscode/
+
+# --- Systeme ---
+.DS_Store
+Thumbs.db
+
+# --- Fichiers LaTeX temporaires (si le rapport est dans le depot) ---
+*.aux
+*.toc
+*.lof
+*.lot
+*.out
+*.log
+*.synctex.gz
