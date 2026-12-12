@@ -31,7 +31,17 @@
           }
         ],
         "url": {
-          "raw": "{{auth}}/api/auth/login"
+          "raw": "http://localhost:9000/api/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
         },
         "body": {
           "mode": "raw",
@@ -66,7 +76,17 @@
           }
         ],
         "url": {
-          "raw": "{{auth}}/api/auth/login"
+          "raw": "http://localhost:9000/api/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
         },
         "body": {
           "mode": "raw",
@@ -103,7 +123,17 @@
           }
         ],
         "url": {
-          "raw": "{{auth}}/api/auth/login"
+          "raw": "http://localhost:9000/api/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
         },
         "body": {
           "mode": "raw",
@@ -133,7 +163,17 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "{{filiere}}/api/filieres/1"
+          "raw": "http://localhost:8081/api/filieres/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "filieres",
+            "1"
+          ]
         }
       }
     },
@@ -173,7 +213,16 @@
           }
         ],
         "url": {
-          "raw": "{{filiere}}/api/filieres"
+          "raw": "http://localhost:8081/api/filieres",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "filieres"
+          ]
         },
         "body": {
           "mode": "raw",
@@ -212,7 +261,16 @@
           }
         ],
         "url": {
-          "raw": "{{filiere}}/api/filieres"
+          "raw": "http://localhost:8081/api/filieres",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "filieres"
+          ]
         },
         "body": {
           "mode": "raw",
@@ -247,7 +305,17 @@
           }
         ],
         "url": {
-          "raw": "{{filiere}}/api/filieres/{{filiere_id}}"
+          "raw": "http://localhost:8081/api/filieres/{{filiere_id}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "filieres",
+            "{{filiere_id}}"
+          ]
         }
       }
     },
@@ -273,7 +341,16 @@
           }
         ],
         "url": {
-          "raw": "{{filiere}}/api/filieres"
+          "raw": "http://localhost:8081/api/filieres",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "filieres"
+          ]
         }
       }
     },
@@ -303,7 +380,16 @@
           }
         ],
         "url": {
-          "raw": "{{filiere}}/api/filieres"
+          "raw": "http://localhost:8081/api/filieres",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "filieres"
+          ]
         },
         "body": {
           "mode": "raw",
@@ -353,7 +439,16 @@
           }
         ],
         "url": {
-          "raw": "{{etudiant}}/api/etudiants"
+          "raw": "http://localhost:8082/api/etudiants",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "api",
+            "etudiants"
+          ]
         },
         "body": {
           "mode": "raw",
@@ -389,7 +484,17 @@
           }
         ],
         "url": {
-          "raw": "{{etudiant}}/api/etudiants/{{etudiant_id}}"
+          "raw": "http://localhost:8082/api/etudiants/{{etudiant_id}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "api",
+            "etudiants",
+            "{{etudiant_id}}"
+          ]
         }
       }
     },
@@ -419,7 +524,17 @@
           }
         ],
         "url": {
-          "raw": "{{filiere}}/api/filieres/{{filiere_id}}"
+          "raw": "http://localhost:8081/api/filieres/{{filiere_id}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "filieres",
+            "{{filiere_id}}"
+          ]
         },
         "body": {
           "mode": "raw",
@@ -455,7 +570,17 @@
           }
         ],
         "url": {
-          "raw": "{{etudiant}}/api/etudiants/{{etudiant_id}}"
+          "raw": "http://localhost:8082/api/etudiants/{{etudiant_id}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "api",
+            "etudiants",
+            "{{etudiant_id}}"
+          ]
         }
       }
     },
@@ -481,7 +606,17 @@
           }
         ],
         "url": {
-          "raw": "{{filiere}}/api/filieres/{{filiere_id}}"
+          "raw": "http://localhost:8081/api/filieres/{{filiere_id}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "filieres",
+            "{{filiere_id}}"
+          ]
         }
       }
     },
@@ -509,7 +644,17 @@
           }
         ],
         "url": {
-          "raw": "{{auth}}/api/auth/refresh"
+          "raw": "http://localhost:9000/api/auth/refresh",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9000",
+          "path": [
+            "api",
+            "auth",
+            "refresh"
+          ]
         },
         "body": {
           "mode": "raw",
@@ -556,7 +701,17 @@
           }
         ],
         "url": {
-          "raw": "{{filiere}}/api/filieres/{{filiere_id}}"
+          "raw": "http://localhost:8081/api/filieres/{{filiere_id}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "filieres",
+            "{{filiere_id}}"
+          ]
         }
       }
     },
@@ -582,7 +737,17 @@
           }
         ],
         "url": {
-          "raw": "{{etudiant}}/api/etudiants/999999"
+          "raw": "http://localhost:8082/api/etudiants/999999",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "api",
+            "etudiants",
+            "999999"
+          ]
         }
       }
     },
@@ -612,7 +777,16 @@
           }
         ],
         "url": {
-          "raw": "{{etudiant}}/api/etudiants"
+          "raw": "http://localhost:8082/api/etudiants",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "api",
+            "etudiants"
+          ]
         },
         "body": {
           "mode": "raw",
@@ -647,7 +821,17 @@
           }
         ],
         "url": {
-          "raw": "{{filiere}}/api/filieres/{{filiere_id}}"
+          "raw": "http://localhost:8081/api/filieres/{{filiere_id}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "filieres",
+            "{{filiere_id}}"
+          ]
         }
       }
     },
@@ -674,7 +858,17 @@
           }
         ],
         "url": {
-          "raw": "{{etudiant}}/api/etudiants/{{etudiant_id}}"
+          "raw": "http://localhost:8082/api/etudiants/{{etudiant_id}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "api",
+            "etudiants",
+            "{{etudiant_id}}"
+          ]
         }
       }
     },
@@ -704,7 +898,16 @@
           }
         ],
         "url": {
-          "raw": "{{etudiant}}/api/etudiants"
+          "raw": "http://localhost:8082/api/etudiants",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "api",
+            "etudiants"
+          ]
         },
         "body": {
           "mode": "raw",
